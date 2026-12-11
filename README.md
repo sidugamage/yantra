@@ -5,13 +5,13 @@
 Pick the skills you want from an interactive menu:
 
 ```bash
-npx skills@latest add YOUR-USERNAME/your-repo
+npx skills@latest add sidugamage/yantra
 ```
 
 ### Skills for codebases inherited from another team
 
 ```bash
-npx skills@latest add https://github.com/YOUR-USERNAME/your-repo/tree/main/handover
+npx skills@latest add https://github.com/sidugamage/yantra/tree/main/handover
 ```
 
 ## Skills
